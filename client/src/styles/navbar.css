@@ -1,0 +1,66 @@
+header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding: 12px clamp(16px, 4vw, 48px);
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+header a {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+header a:hover {
+  color: var(--primary);
+}
+
+header a.brand {
+  color: var(--primary);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+header form.search {
+  flex: 1;
+  flex-direction: row;
+  gap: 8px;
+  max-width: 520px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+.search input {
+  flex: 1;
+  min-width: 0;
+  background: var(--bg);
+}
+
+@media (max-width: 700px) {
+  header form.search {
+    order: 3;
+    flex-basis: 100%;
+  }
+}

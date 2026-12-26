@@ -1,0 +1,32 @@
+
+header.admin {
+  background: var(--ink);
+  border-color: var(--ink);
+}
+
+header.admin a,
+header.admin a.brand {
+  color: #fff;
+}
+
+header.admin a:hover {
+  color: #5eead4;
+}
+
+header.admin button {
+  background: transparent;
+  border-color: #ffffff66;
+}
+
+main.admin .grid h3 {
+  white-space: normal;
+}
+
+form.status {
+  flex-direction: row;
+  flex-wrap: wrap;
+  max-width: none;
+  margin: 10px 0 0;
+  padding: 0;
+  border: 0;
+}
